@@ -1,6 +1,11 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-17",
   "levels": {
-    "PSUBNKBEES": 1.5
+    "NIFTYBEES": 1.0,
+    "MON100": 1.0,
+    "BANKBEES": 1.0,
+    "ITBEES": 4.5,
+    "AUTOBEES": 1.5,
+    "PSUBNKBEES": 2.5
   }
 }
