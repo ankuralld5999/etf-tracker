@@ -1,11 +1,6 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "levels": {
-    "MON100": 1.0,
-    "HDFCSML250": 1.0,
-    "BANKBEES": 1.0,
-    "GOLDBEES": 1.5,
-    "AUTOBEES": 1.0,
-    "PSUBNKBEES": 1.0
+    "MON100": 1.5
   }
 }
