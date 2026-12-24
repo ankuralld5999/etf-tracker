@@ -1,6 +1,8 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "levels": {
-    "MON100": 1.5
+    "ITBEES": 2.0,
+    "AUTOBEES": 1.0,
+    "FMCGIETF": 1.0
   }
 }
